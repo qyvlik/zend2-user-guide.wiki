@@ -1,1 +1,1 @@
-Welcome to the zend2-user-guide wiki!
+https://wiki.jikexueyuan.com/project/zend2-user-guide/routing-and-controllers.html
